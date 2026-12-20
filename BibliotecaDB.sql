@@ -62,3 +62,9 @@ FROM Libros
 INNER JOIN Autores
 ON Libros.AutorId = Autores.Id;
 GO
+
+-- Mostrar solamente los libros disponibles
+SELECT *
+FROM Libros
+WHERE Disponible = 1;
+GO
