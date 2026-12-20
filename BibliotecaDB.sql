@@ -41,3 +41,11 @@ VALUES
     ('Design Patterns', 0, 2),
     ('HTML and CSS: Design and Build Websites', 1, 3);
 GO
+
+-- Consultar todos los autores registrados
+SELECT * FROM Autores;
+GO
+
+-- Consultar todos los libros registrados
+SELECT * FROM Libros;
+GO
