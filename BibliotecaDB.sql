@@ -49,3 +49,16 @@ GO
 -- Consultar todos los libros registrados
 SELECT * FROM Libros;
 GO
+
+-- Consultar los libros junto con el nombre de sus autores
+SELECT
+    Libros.Id,
+    Libros.Titulo,
+    Autores.Nombre AS Autor,
+    Libros.Disponible
+FROM Libros
+
+-- Relacionar la tabla Libros con la tabla Autores
+INNER JOIN Autores
+ON Libros.AutorId = Autores.Id;
+GO
