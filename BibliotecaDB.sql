@@ -24,3 +24,20 @@ CREATE TABLE Libros (
     REFERENCES Autores(Id)
 );
 GO
+
+-- Insertar tres autores
+INSERT INTO Autores (Nombre)
+VALUES
+    ('Robert C. Martin'),
+    ('Erich Gamma'),
+    ('Jon Duckett');
+GO
+
+-- Insertar los cuatro libros
+INSERT INTO Libros (Titulo, Disponible, AutorId)
+VALUES
+    ('Clean Code', 1, 1),
+    ('The Clean Coder', 1, 1),
+    ('Design Patterns', 0, 2),
+    ('HTML and CSS: Design and Build Websites', 1, 3);
+GO
