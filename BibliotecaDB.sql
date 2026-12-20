@@ -68,3 +68,9 @@ SELECT *
 FROM Libros
 WHERE Disponible = 1;
 GO
+
+-- Mostrar los libros ordenados por su titulo
+SELECT *
+FROM Libros
+ORDER BY Titulo ASC;
+GO
